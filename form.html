@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <h2>Registration Form</h2>
+
+    <form >
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" ><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" ><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="checkbox"  name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="checkbox"  name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="checkbox"  name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
+
+        <label>Year</label><br>
+        <input type="radio"  name="year" value="1st Year" required>
+        <label for="year1">1st Year</label>
+
+        <input type="radio"  name="year" value="2nd Year">
+        <label for="year2">2nd Year</label>
+
+        <input type="radio"  name="year" value="3rd Year">
+        <label for="year3">3rd Year</label>
+
+        <input type="radio"  name="year" value="4th Year">
+        <label for="year4">4th Year</label>
+        <br><br>
+
+        <label for="department">Department:</label><br>
+        <select id="department" name="department" required>
+            <option value="">-- Select Department --</option>
+            <option value="CSE">Computer Science</option>
+            <option value="ECE">Electronics & Communication</option>
+            <option value="ME">Mechanical Engineering</option>
+            <option value="CE">Civil Engineering</option>
+            <option value="IT">IT engineering</option>
+        </select>
+        <br><br>
+        
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
